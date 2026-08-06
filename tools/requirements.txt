@@ -1,0 +1,11 @@
+bleak>=3.0
+sounddevice>=0.5    # optional, only needed for --play
+torch>=2.5          # optional, only needed for --transcribe / --assistant
+transformers>=4.57  # optional, only needed for --transcribe (Parakeet support)
+librosa             # optional, required by ParakeetFeatureExtractor
+numpy
+# --assistant only: Qwen3 replies spoken back through the device speaker
+accelerate          # required by the Qwen3 device_map loader
+bitsandbytes        # 4-bit quantisation, so the 8B model fits in 12 GB
+kokoro-onnx>=0.4    # TTS; the torch build of kokoro requires Python < 3.13
+scipy               # 24 kHz -> 16 kHz resampling
